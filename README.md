@@ -1,6 +1,6 @@
 # Multi-Source Candidate Data Transformer
 
-**Eightfold Engineering Intern (Jul–Dec 2026) — Assignment**
+**Eightfold Engineering Intern  — Assignment**
 
 This project merges candidate data from multiple sources into a single canonical JSON profile. It normalizes fields, resolves conflicts across sources, records provenance, assigns confidence scores, and supports runtime output reshaping via a JSON configuration file.
 
