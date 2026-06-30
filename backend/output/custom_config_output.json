@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "errors": [],
+  "sources_used": [
+    "recruiter_csv",
+    "ats_json",
+    "resume",
+    "notes"
+  ],
+  "output": {
+    "full_name": "Jane Doe",
+    "primary_email": "jane.doe@acme.io",
+    "phone": "+14155550142",
+    "skills": [
+      "{'name': 'AWS', 'confidence': 0.99, 'sources': ['ats_json', 'resume', 'notes']}",
+      "{'name': 'Kubernetes', 'confidence': 0.99, 'sources': ['ats_json', 'resume', 'notes']}",
+      "{'name': 'Python', 'confidence': 0.99, 'sources': ['ats_json', 'resume', 'notes']}",
+      "{'name': 'JavaScript', 'confidence': 0.955, 'sources': ['ats_json', 'resume']}",
+      "{'name': 'PostgreSQL', 'confidence': 0.955, 'sources': ['ats_json', 'resume']}",
+      "{'name': 'Docker', 'confidence': 0.525, 'sources': ['resume']}",
+      "{'name': 'Node.js', 'confidence': 0.525, 'sources': ['resume']}",
+      "{'name': 'React', 'confidence': 0.525, 'sources': ['resume']}",
+      "{'name': 'TypeScript', 'confidence': 0.525, 'sources': ['resume']}",
+      "{'name': 'Terraform', 'confidence': 0.275, 'sources': ['notes']}"
+    ],
+    "overall_confidence": 0.96
+  }
+}

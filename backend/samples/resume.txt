@@ -1,0 +1,14 @@
+Jane Doe
+San Francisco, CA  •  jane.doe@acme.io  •  +1 415-555-0142
+https://linkedin.com/in/janedoe  •  https://github.com/janedoe
+
+Experience
+Senior Software Engineer at Acme Corp (2021-04 - present)
+Software Engineer at Globex (2018-08 - 2021-03)
+Intern at Initech (2017-06 - 2017-08)
+
+Skills
+Python, JavaScript, TypeScript, React, Node.js, Kubernetes, AWS, PostgreSQL, Docker
+
+Education
+UC Berkeley - B.S. Computer Science - 2018

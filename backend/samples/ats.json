@@ -1,0 +1,19 @@
+{
+  "candidateName": "Jane Doe",
+  "emailAddress": "jane.doe@acme.io",
+  "phoneNumber": "+14155550142",
+  "currentRole": "Senior Software Engineer",
+  "currentEmployer": "Acme Corp",
+  "totalExperienceYears": 7,
+  "location": { "city": "San Francisco", "state": "CA", "country": "USA" },
+  "linkedinUrl": "https://linkedin.com/in/janedoe",
+  "githubUrl": "https://github.com/janedoe",
+  "skills": ["Python", "JS", "k8s", "AWS", "PostgreSQL"],
+  "workHistory": [
+    { "company": "Acme Corp", "title": "Senior Software Engineer", "startDate": "2021-04", "endDate": "present", "summary": "Led migration to k8s; built data ingestion pipelines." },
+    { "company": "Globex", "title": "Software Engineer", "startDate": "2018-08", "endDate": "2021-03", "summary": "Worked on payments services." }
+  ],
+  "education": [
+    { "institution": "UC Berkeley", "degree": "B.S.", "field": "Computer Science", "endYear": 2018 }
+  ]
+}

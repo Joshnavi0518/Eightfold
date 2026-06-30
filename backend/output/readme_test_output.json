@@ -1,0 +1,444 @@
+{
+  "ok": true,
+  "errors": [],
+  "sources_used": [
+    "recruiter_csv",
+    "ats_json",
+    "resume",
+    "notes"
+  ],
+  "output": {
+    "candidate_id": "cand_d289359ada55",
+    "full_name": "Jane Doe",
+    "emails": [
+      "jane.doe@acme.io"
+    ],
+    "phones": [
+      "+14155550142"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/janedoe",
+      "github": "https://github.com/janedoe",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": 7.0,
+    "skills": [
+      {
+        "name": "AWS",
+        "confidence": 0.99,
+        "sources": [
+          "ats_json",
+          "resume",
+          "notes"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.99,
+        "sources": [
+          "ats_json",
+          "resume",
+          "notes"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.99,
+        "sources": [
+          "ats_json",
+          "resume",
+          "notes"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.955,
+        "sources": [
+          "ats_json",
+          "resume"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "confidence": 0.955,
+        "sources": [
+          "ats_json",
+          "resume"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.525,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "confidence": 0.525,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.525,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.525,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Terraform",
+        "confidence": 0.275,
+        "sources": [
+          "notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": "2021-04",
+        "end": "present",
+        "summary": "Led migration to k8s; built data ingestion pipelines."
+      },
+      {
+        "company": "Globex",
+        "title": "Software Engineer",
+        "start": "2018-08",
+        "end": "2021-03",
+        "summary": "Worked on payments services."
+      },
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": "present",
+        "summary": null
+      },
+      {
+        "company": "Acme",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      },
+      {
+        "company": "In",
+        "title": "Intern",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "UC Berkeley",
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "end_year": 2018
+      },
+      {
+        "institution": "UC Berkeley - B.S. Computer Science",
+        "degree": null,
+        "field": null,
+        "end_year": 2018
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "max_trust"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "max_trust"
+      },
+      {
+        "field": "years_experience",
+        "source": "ats_json",
+        "method": "max_trust"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "richest"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "first"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json",
+        "method": "first"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "skills",
+        "source": "merge",
+        "method": "union_with_boost"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "education",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "candidate_id",
+        "source": "derived",
+        "method": "sha1(name|emails)"
+      }
+    ],
+    "overall_confidence": 0.96
+  },
+  "canonical": {
+    "candidate_id": "cand_d289359ada55",
+    "full_name": "Jane Doe",
+    "emails": [
+      "jane.doe@acme.io"
+    ],
+    "phones": [
+      "+14155550142"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/janedoe",
+      "github": "https://github.com/janedoe",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": 7.0,
+    "skills": [
+      {
+        "name": "AWS",
+        "confidence": 0.99,
+        "sources": [
+          "ats_json",
+          "resume",
+          "notes"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.99,
+        "sources": [
+          "ats_json",
+          "resume",
+          "notes"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.99,
+        "sources": [
+          "ats_json",
+          "resume",
+          "notes"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.955,
+        "sources": [
+          "ats_json",
+          "resume"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "confidence": 0.955,
+        "sources": [
+          "ats_json",
+          "resume"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.525,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "confidence": 0.525,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.525,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.525,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Terraform",
+        "confidence": 0.275,
+        "sources": [
+          "notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": "2021-04",
+        "end": "present",
+        "summary": "Led migration to k8s; built data ingestion pipelines."
+      },
+      {
+        "company": "Globex",
+        "title": "Software Engineer",
+        "start": "2018-08",
+        "end": "2021-03",
+        "summary": "Worked on payments services."
+      },
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": "present",
+        "summary": null
+      },
+      {
+        "company": "Acme",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      },
+      {
+        "company": "In",
+        "title": "Intern",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [
+      {
+        "institution": "UC Berkeley",
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "end_year": 2018
+      },
+      {
+        "institution": "UC Berkeley - B.S. Computer Science",
+        "degree": null,
+        "field": null,
+        "end_year": 2018
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "max_trust"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "max_trust"
+      },
+      {
+        "field": "years_experience",
+        "source": "ats_json",
+        "method": "max_trust"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "richest"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "ats_json",
+        "method": "first"
+      },
+      {
+        "field": "links.github",
+        "source": "ats_json",
+        "method": "first"
+      },
+      {
+        "field": "emails",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "skills",
+        "source": "merge",
+        "method": "union_with_boost"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "education",
+        "source": "ats_json",
+        "method": "union"
+      },
+      {
+        "field": "candidate_id",
+        "source": "derived",
+        "method": "sha1(name|emails)"
+      }
+    ],
+    "overall_confidence": 0.96
+  }
+}

@@ -1,0 +1,5 @@
+Name: Jane Doe
+Location: San Francisco, CA
+Title: Sr. SWE
+Skills: python, kubernetes, aws, terraform
+7+ years of experience. Strong system-design background. Reachable at jane.doe@acme.io or 415-555-0142.
